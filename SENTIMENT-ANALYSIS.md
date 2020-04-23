@@ -1,6 +1,6 @@
 ## Sentiment analysis related to the Students of MNSUA-Multan.
 ### Dataset Information:
-                    We are creating a google form, contain blow question. And the separate links with students. After all, Dataset consisted of 80 instances.
+We are creating a google form, contain blow question. And the separate links with students. After all, Dataset consisted of 80 instances.
 
 Google form contains the following questions.
 
